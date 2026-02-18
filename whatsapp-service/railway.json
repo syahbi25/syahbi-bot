@@ -1,0 +1,14 @@
+{
+  "schema": "https://raw.githubusercontent.com/railwayapp/starters/main/packages/railway/schema.json",
+  "display": {
+    "name": "WhatsApp Bot Service",
+    "description": "Baileys-based WhatsApp integration service for Laravel",
+    "category": "backend",
+    "color": "#25D366"
+  },
+  "deploy": {
+    "github": {
+      "repo": ""
+    }
+  }
+}
